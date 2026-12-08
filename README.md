@@ -1,3 +1,3 @@
-# Getting Snapshops
-To extract snapshots, run model_snapshots.sh
-This will execute extract_snapshots.sh for different XGLM models on the UFAL cluster.
+**Description:** PhD research code on language "detector" and "combinator" neurons in multilingual LMs (XGLM), with layer-targeted fine-tuning experiments.
+**Topics:** `interpretability` `multilingual` `neurons` `xglm` `machine-translation` `pytorch`
+ 
